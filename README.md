@@ -117,6 +117,7 @@ Web Components is a combination of multiple HTML & JS Specs like Custom Elements
 
 ### Community Maintained
 - [Stencil Web Component Starter](https://github.com/khaledosman/stencil-web-components-demo) – Opinionated starter including automated documentation.
+- [Stencil Storybook Boilerplate](https://github.com/artursopelnik/stencil-storybook-boilerplate) – Monorepo starter for design systems with Storybook, Style Dictionary and Next.js SSR.
 
 ## Tooling & Automation
 - [Create Stencil](https://github.com/ionic-team/create-stencil) – CLI script to bootstrap fresh Stencil projects quickly.
